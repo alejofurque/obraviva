@@ -80,7 +80,7 @@ export function viewerZones(captures: Pick<Capture3d, 'zone'>[]): string[] {
         <div class="stage" [class.with-panel]="aligning()">
           <div class="scene-frame">
             <app-splat-viewer #viewer class="scene" [captures]="viewerCaptures()" [activeIndex]="activeIndex()"
-                              [crossfade]="true" />
+                              [crossfade]="true" [bounded]="!aligning()" />
             <button type="button" class="recenter" (click)="viewer.recenter()">Recentrar</button>
           </div>
 
